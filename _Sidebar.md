@@ -1,0 +1,7 @@
+- [Home](https://github.com/TagnumElite/VectorBot/wiki)
+- [Commands](https://github.com/TagnumElite/VectorBot/wiki/Commands)
+- [Installation Guides](https://github.com/TagnumElite/VectorBot/wiki/Installation-Guides)
+    - [Ubuntu](https://github.com/TagnumElite/VectorBot/wiki/Installation-Guides#ubuntu-16.04+)
+    - [Windows](https://github.com/TagnumElite/VectorBot/wiki/Installation-Guides#windows)
+    - [OS X](https://github.com/TagnumElite/VectorBot/wiki/Installation-Guides#os-x)
+- [FAQ](https://github.com/TagnumElite/VectorBot/wiki/FAQ)
