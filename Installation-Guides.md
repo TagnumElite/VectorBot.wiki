@@ -1,7 +1,7 @@
 ## ToC
 
 - [Windows](#windows)
-- [Ubuntu](#ubuntu-16.04+)
+- [Ubuntu](#ubuntu-1604)
 - [OS X](#os-x)
 
 # Ubuntu 16.04+
